@@ -1,0 +1,1101 @@
+{
+  "_petunjuk": "Tiap tingkat berisi 7 era, tiap era berisi 5 soal. Pada 'pilihan', jawaban BENAR wajib ditulis PERTAMA (urutan diacak otomatis saat main). Tiap soal punya tepat 4 pilihan.",
+  "mudah": [
+    [
+      {
+        "pertanyaan": "Fosil Pithecanthropus erectus ditemukan oleh Eugene Dubois di daerah...",
+        "pilihan": [
+          "Trinil",
+          "Sangiran",
+          "Ngandong",
+          "Wajak"
+        ],
+        "penjelasan": "Dubois menemukannya di Trinil, Ngawi, Jawa Timur, pada tahun 1891."
+      },
+      {
+        "pertanyaan": "Pada zaman apa manusia mulai bercocok tanam dan menetap?",
+        "pilihan": [
+          "Neolitikum",
+          "Paleolitikum",
+          "Mesolitikum",
+          "Megalitikum"
+        ],
+        "penjelasan": "Pada zaman Neolitikum manusia mulai bertani, beternak, dan hidup menetap."
+      },
+      {
+        "pertanyaan": "Kapak perimbas dan kapak genggam adalah peninggalan zaman...",
+        "pilihan": [
+          "Paleolitikum",
+          "Neolitikum",
+          "Perunggu",
+          "Besi"
+        ],
+        "penjelasan": "Kapak perimbas dan kapak genggam adalah alat batu kasar dari zaman Paleolitikum (batu tua)."
+      },
+      {
+        "pertanyaan": "Zaman prasejarah adalah zaman sebelum manusia mengenal...",
+        "pilihan": [
+          "Tulisan",
+          "Api",
+          "Alat batu",
+          "Pertanian"
+        ],
+        "penjelasan": "Prasejarah adalah masa sebelum ada tulisan. Sejarah dimulai sejak manusia mengenal tulisan."
+      },
+      {
+        "pertanyaan": "Salah satu manfaat penemuan api bagi manusia purba adalah...",
+        "pilihan": [
+          "Memasak makanan",
+          "Menulis",
+          "Membuat candi",
+          "Berdagang"
+        ],
+        "penjelasan": "Api dipakai untuk memasak, menghangatkan badan, penerangan, dan mengusir hewan buas."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Kerajaan Hindu tertua di Indonesia adalah...",
+        "pilihan": [
+          "Kutai",
+          "Tarumanegara",
+          "Sriwijaya",
+          "Kalingga"
+        ],
+        "penjelasan": "Kutai di Kalimantan Timur berdiri sekitar abad ke-4 M dan meninggalkan prasasti Yupa."
+      },
+      {
+        "pertanyaan": "Candi Borobudur adalah peninggalan agama...",
+        "pilihan": [
+          "Buddha",
+          "Hindu",
+          "Islam",
+          "Konghucu"
+        ],
+        "penjelasan": "Borobudur adalah candi Buddha peninggalan Dinasti Syailendra."
+      },
+      {
+        "pertanyaan": "Candi Prambanan adalah peninggalan agama...",
+        "pilihan": [
+          "Hindu",
+          "Islam",
+          "Buddha",
+          "Kristen"
+        ],
+        "penjelasan": "Prambanan adalah candi Hindu yang dipersembahkan untuk Trimurti: Brahma, Wisnu, dan Siwa."
+      },
+      {
+        "pertanyaan": "Kerajaan Sriwijaya terkenal sebagai kerajaan...",
+        "pilihan": [
+          "Maritim",
+          "Agraris",
+          "Peternakan",
+          "Industri"
+        ],
+        "penjelasan": "Sriwijaya menguasai jalur laut dan perdagangan di Selat Malaka, sehingga disebut kerajaan maritim."
+      },
+      {
+        "pertanyaan": "Candi Borobudur terletak di daerah...",
+        "pilihan": [
+          "Magelang",
+          "Malang",
+          "Bandung",
+          "Kediri"
+        ],
+        "penjelasan": "Borobudur berada di Magelang, Jawa Tengah."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Pendiri Kerajaan Majapahit adalah...",
+        "pilihan": [
+          "Raden Wijaya",
+          "Gajah Mada",
+          "Hayam Wuruk",
+          "Ken Arok"
+        ],
+        "penjelasan": "Raden Wijaya mendirikan Majapahit pada tahun 1293 dan bergelar Kertarajasa Jayawardhana."
+      },
+      {
+        "pertanyaan": "Sumpah Palapa diucapkan oleh...",
+        "pilihan": [
+          "Gajah Mada",
+          "Raden Wijaya",
+          "Hayam Wuruk",
+          "Mpu Prapanca"
+        ],
+        "penjelasan": "Gajah Mada bersumpah tidak akan menikmati palapa sebelum Nusantara bersatu."
+      },
+      {
+        "pertanyaan": "Walisongo menyebarkan agama Islam di pulau...",
+        "pilihan": [
+          "Jawa",
+          "Sumatra",
+          "Kalimantan",
+          "Sulawesi"
+        ],
+        "penjelasan": "Walisongo (sembilan wali) berdakwah di Pulau Jawa."
+      },
+      {
+        "pertanyaan": "Kerajaan Islam pertama di Pulau Jawa adalah...",
+        "pilihan": [
+          "Demak",
+          "Mataram",
+          "Banten",
+          "Cirebon"
+        ],
+        "penjelasan": "Demak yang didirikan Raden Patah adalah kerajaan Islam pertama di Jawa."
+      },
+      {
+        "pertanyaan": "Sunan Kalijaga menyebarkan agama Islam melalui kesenian...",
+        "pilihan": [
+          "Wayang",
+          "Perang",
+          "Pajak",
+          "Pelayaran"
+        ],
+        "penjelasan": "Sunan Kalijaga berdakwah lewat wayang dan gamelan yang dekat dengan budaya masyarakat."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "VOC didirikan pada tahun...",
+        "pilihan": [
+          "1602",
+          "1511",
+          "1596",
+          "1799"
+        ],
+        "penjelasan": "VOC didirikan tahun 1602 dan dibubarkan tahun 1799."
+      },
+      {
+        "pertanyaan": "Bangsa yang menjajah Indonesia paling lama adalah...",
+        "pilihan": [
+          "Belanda",
+          "Portugis",
+          "Inggris",
+          "Jepang"
+        ],
+        "penjelasan": "Belanda berkuasa paling lama, sejak kedatangan VOC (1602) hingga tahun 1942."
+      },
+      {
+        "pertanyaan": "Pada 1942 pemerintah kolonial Belanda menyerah kepada...",
+        "pilihan": [
+          "Jepang",
+          "Inggris",
+          "Amerika",
+          "Prancis"
+        ],
+        "penjelasan": "Belanda menyerah kepada Jepang pada Maret 1942 lewat Perjanjian Kalijati."
+      },
+      {
+        "pertanyaan": "Pahlawan wanita dari Aceh yang melawan Belanda adalah...",
+        "pilihan": [
+          "Cut Nyak Dien",
+          "R.A. Kartini",
+          "Dewi Sartika",
+          "Martha Christina Tiahahu"
+        ],
+        "penjelasan": "Cut Nyak Dien berjuang dalam Perang Aceh. Kartini dan Dewi Sartika adalah tokoh pendidikan perempuan."
+      },
+      {
+        "pertanyaan": "Pattimura memimpin perlawanan rakyat di daerah...",
+        "pilihan": [
+          "Maluku",
+          "Aceh",
+          "Bali",
+          "Banjar"
+        ],
+        "penjelasan": "Pattimura memimpin perlawanan di Maluku (Saparua) pada tahun 1817."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Budi Utomo didirikan pada tanggal...",
+        "pilihan": [
+          "20 Mei 1908",
+          "28 Oktober 1928",
+          "17 Agustus 1945",
+          "10 November 1945"
+        ],
+        "penjelasan": "Budi Utomo berdiri 20 Mei 1908, kini diperingati sebagai Hari Kebangkitan Nasional."
+      },
+      {
+        "pertanyaan": "Sumpah Pemuda diikrarkan pada tahun...",
+        "pilihan": [
+          "1928",
+          "1908",
+          "1912",
+          "1945"
+        ],
+        "penjelasan": "Sumpah Pemuda diikrarkan pada 28 Oktober 1928 dalam Kongres Pemuda II."
+      },
+      {
+        "pertanyaan": "Lagu Indonesia Raya pertama kali diperdengarkan oleh...",
+        "pilihan": [
+          "W.R. Supratman",
+          "Ismail Marzuki",
+          "C. Simanjuntak",
+          "Ki Hajar Dewantara"
+        ],
+        "penjelasan": "W.R. Supratman memainkannya dengan biola pada Kongres Pemuda II, 28 Oktober 1928."
+      },
+      {
+        "pertanyaan": "Tiga ikrar Sumpah Pemuda adalah satu tanah air, satu bangsa, dan satu...",
+        "pilihan": [
+          "Bahasa",
+          "Agama",
+          "Budaya",
+          "Suku"
+        ],
+        "penjelasan": "Ikrar ketiga berbunyi menjunjung bahasa persatuan, yaitu bahasa Indonesia."
+      },
+      {
+        "pertanyaan": "Ki Hajar Dewantara mendirikan perguruan...",
+        "pilihan": [
+          "Taman Siswa",
+          "INS Kayutanam",
+          "Muhammadiyah",
+          "Kartini School"
+        ],
+        "penjelasan": "Ki Hajar Dewantara mendirikan Taman Siswa di Yogyakarta pada tahun 1922."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Proklamasi kemerdekaan Indonesia dibacakan pada tanggal...",
+        "pilihan": [
+          "17 Agustus 1945",
+          "28 Oktober 1928",
+          "10 November 1945",
+          "1 Juni 1945"
+        ],
+        "penjelasan": "Proklamasi dibacakan pada 17 Agustus 1945 di Jalan Pegangsaan Timur 56, Jakarta."
+      },
+      {
+        "pertanyaan": "Teks proklamasi dibacakan oleh...",
+        "pilihan": [
+          "Soekarno",
+          "Moh. Hatta",
+          "Sutan Sjahrir",
+          "Jenderal Soedirman"
+        ],
+        "penjelasan": "Soekarno membacakan teks proklamasi didampingi Moh. Hatta."
+      },
+      {
+        "pertanyaan": "Bendera Sang Saka Merah Putih yang dikibarkan saat proklamasi dijahit oleh...",
+        "pilihan": [
+          "Fatmawati",
+          "Kartini",
+          "Dewi Sartika",
+          "Cut Nyak Dien"
+        ],
+        "penjelasan": "Fatmawati, istri Soekarno, menjahit bendera pusaka tersebut."
+      },
+      {
+        "pertanyaan": "Proklamasi kemerdekaan dibacakan di kota...",
+        "pilihan": [
+          "Jakarta",
+          "Bandung",
+          "Surabaya",
+          "Yogyakarta"
+        ],
+        "penjelasan": "Proklamasi dibacakan di kediaman Soekarno di Jakarta."
+      },
+      {
+        "pertanyaan": "Presiden dan Wakil Presiden RI yang pertama adalah...",
+        "pilihan": [
+          "Soekarno dan Moh. Hatta",
+          "Soekarno dan Sutan Sjahrir",
+          "Moh. Hatta dan Sjahrir",
+          "Soedirman dan Soekarno"
+        ],
+        "penjelasan": "PPKI memilih Soekarno dan Moh. Hatta pada 18 Agustus 1945."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Presiden Republik Indonesia ke-3 adalah...",
+        "pilihan": [
+          "B.J. Habibie",
+          "Soeharto",
+          "Abdurrahman Wahid",
+          "Megawati"
+        ],
+        "penjelasan": "B.J. Habibie menggantikan Soeharto pada 21 Mei 1998."
+      },
+      {
+        "pertanyaan": "Reformasi terjadi setelah Presiden Soeharto mundur pada tahun...",
+        "pilihan": [
+          "1998",
+          "1965",
+          "1966",
+          "2004"
+        ],
+        "penjelasan": "Soeharto mundur pada 21 Mei 1998, lalu era Reformasi dimulai."
+      },
+      {
+        "pertanyaan": "Konferensi Asia-Afrika 1955 diselenggarakan di kota...",
+        "pilihan": [
+          "Bandung",
+          "Jakarta",
+          "Surabaya",
+          "Yogyakarta"
+        ],
+        "penjelasan": "KAA 1955 diselenggarakan di Gedung Merdeka, Bandung."
+      },
+      {
+        "pertanyaan": "Presiden Republik Indonesia ke-6 adalah...",
+        "pilihan": [
+          "Susilo Bambang Yudhoyono",
+          "Megawati Soekarnoputri",
+          "Joko Widodo",
+          "Abdurrahman Wahid"
+        ],
+        "penjelasan": "Susilo Bambang Yudhoyono menjabat sebagai presiden pada tahun 2004 sampai 2014."
+      },
+      {
+        "pertanyaan": "Presiden perempuan pertama di Indonesia adalah...",
+        "pilihan": [
+          "Megawati Soekarnoputri",
+          "Khofifah",
+          "Tri Rismaharini",
+          "Sri Mulyani"
+        ],
+        "penjelasan": "Megawati Soekarnoputri menjabat sebagai presiden kelima RI pada tahun 2001 sampai 2004."
+      }
+    ]
+  ],
+  "sedang": [
+    [
+      {
+        "pertanyaan": "Situs manusia purba Sangiran terletak di...",
+        "pilihan": [
+          "Sragen",
+          "Ngawi",
+          "Mojokerto",
+          "Pacitan"
+        ],
+        "penjelasan": "Situs Sangiran berada di Sragen, Jawa Tengah, dan diakui UNESCO sebagai warisan dunia."
+      },
+      {
+        "pertanyaan": "Kjokkenmoddinger adalah...",
+        "pilihan": [
+          "Tumpukan sampah kulit kerang",
+          "Kuburan batu",
+          "Alat dari tulang",
+          "Lukisan di dinding gua"
+        ],
+        "penjelasan": "Kjokkenmoddinger (sampah dapur) adalah tumpukan kulit kerang sisa makanan manusia purba di pantai."
+      },
+      {
+        "pertanyaan": "Fosil manusia kerdil yang ditemukan di Liang Bua, Flores, adalah...",
+        "pilihan": [
+          "Homo floresiensis",
+          "Homo soloensis",
+          "Homo wajakensis",
+          "Pithecanthropus robustus"
+        ],
+        "penjelasan": "Homo floresiensis ditemukan di Liang Bua, Flores, pada tahun 2003."
+      },
+      {
+        "pertanyaan": "Lukisan cap tangan di dinding gua Leang-Leang terdapat di...",
+        "pilihan": [
+          "Sulawesi Selatan",
+          "Papua",
+          "Jawa Barat",
+          "Sumatra Utara"
+        ],
+        "penjelasan": "Gua Leang-Leang berada di Maros, Sulawesi Selatan."
+      },
+      {
+        "pertanyaan": "Kapak Sumatra (pebble) adalah hasil kebudayaan...",
+        "pilihan": [
+          "Bacson-Hoabinh",
+          "Pacitan",
+          "Ngandong",
+          "Dongson"
+        ],
+        "penjelasan": "Kapak Sumatra adalah hasil budaya Bacson-Hoabinh dari masa Mesolitikum."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Raja terkenal dari Kerajaan Kutai adalah...",
+        "pilihan": [
+          "Mulawarman",
+          "Purnawarman",
+          "Balaputradewa",
+          "Airlangga"
+        ],
+        "penjelasan": "Mulawarman adalah raja Kutai yang disebut dalam prasasti Yupa."
+      },
+      {
+        "pertanyaan": "Pendeta Tiongkok yang belajar agama Buddha di Sriwijaya adalah...",
+        "pilihan": [
+          "I-Tsing",
+          "Fa-Hien",
+          "Marco Polo",
+          "Ibnu Battuta"
+        ],
+        "penjelasan": "I-Tsing singgah di Sriwijaya pada abad ke-7 untuk belajar bahasa Sanskerta dan agama Buddha."
+      },
+      {
+        "pertanyaan": "Raja terbesar Kerajaan Tarumanegara adalah...",
+        "pilihan": [
+          "Purnawarman",
+          "Mulawarman",
+          "Sanjaya",
+          "Hayam Wuruk"
+        ],
+        "penjelasan": "Purnawarman meninggalkan prasasti Ciaruteun yang bergambar jejak telapak kakinya."
+      },
+      {
+        "pertanyaan": "Raja yang membagi Kerajaan Kahuripan menjadi Janggala dan Panjalu adalah...",
+        "pilihan": [
+          "Airlangga",
+          "Jayabaya",
+          "Ken Arok",
+          "Kertanegara"
+        ],
+        "penjelasan": "Airlangga membagi Kahuripan sebelum turun takhta untuk menghindari perebutan kekuasaan."
+      },
+      {
+        "pertanyaan": "Pendiri Kerajaan Singasari adalah...",
+        "pilihan": [
+          "Ken Arok",
+          "Ken Dedes",
+          "Anusapati",
+          "Tohjaya"
+        ],
+        "penjelasan": "Ken Arok mendirikan Singasari pada tahun 1222 setelah mengalahkan Kertajaya dari Kediri."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Kerajaan Islam pertama di Indonesia adalah...",
+        "pilihan": [
+          "Samudera Pasai",
+          "Demak",
+          "Mataram",
+          "Banten"
+        ],
+        "penjelasan": "Samudera Pasai di Aceh berdiri sekitar abad ke-13."
+      },
+      {
+        "pertanyaan": "Majapahit mencapai puncak kejayaan pada masa raja...",
+        "pilihan": [
+          "Hayam Wuruk",
+          "Wikramawardhana",
+          "Kertarajasa",
+          "Brawijaya"
+        ],
+        "penjelasan": "Di bawah Hayam Wuruk (1350-1389) dan Gajah Mada, Majapahit mencapai puncak kejayaan."
+      },
+      {
+        "pertanyaan": "Kitab Negarakertagama ditulis oleh...",
+        "pilihan": [
+          "Mpu Prapanca",
+          "Mpu Tantular",
+          "Mpu Sedah",
+          "Mpu Kanwa"
+        ],
+        "penjelasan": "Mpu Prapanca menulis Negarakertagama pada tahun 1365."
+      },
+      {
+        "pertanyaan": "Dua kerajaan Islam di Maluku yang terkenal sebagai penghasil rempah-rempah adalah...",
+        "pilihan": [
+          "Ternate dan Tidore",
+          "Gowa dan Tallo",
+          "Banten dan Cirebon",
+          "Demak dan Pajang"
+        ],
+        "penjelasan": "Ternate dan Tidore terkenal sebagai penghasil cengkih dan pala."
+      },
+      {
+        "pertanyaan": "Pendiri Kerajaan Demak adalah...",
+        "pilihan": [
+          "Raden Patah",
+          "Fatahillah",
+          "Sultan Trenggono",
+          "Jaka Tingkir"
+        ],
+        "penjelasan": "Raden Patah mendirikan Demak sekitar akhir abad ke-15."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Sistem Tanam Paksa (Cultuurstelsel) diterapkan oleh Gubernur Jenderal...",
+        "pilihan": [
+          "Van den Bosch",
+          "Daendels",
+          "Raffles",
+          "Van Deventer"
+        ],
+        "penjelasan": "Van den Bosch menerapkan Tanam Paksa mulai tahun 1830."
+      },
+      {
+        "pertanyaan": "Jalan Raya Pos yang dibangun Daendels membentang dari...",
+        "pilihan": [
+          "Anyer sampai Panarukan",
+          "Batavia sampai Bogor",
+          "Surabaya sampai Malang",
+          "Bandung sampai Cirebon"
+        ],
+        "penjelasan": "Daendels membangun Jalan Raya Pos dari Anyer ke Panarukan dengan kerja paksa pada 1808-1811."
+      },
+      {
+        "pertanyaan": "Perang Padri dipimpin oleh tokoh...",
+        "pilihan": [
+          "Tuanku Imam Bonjol",
+          "Pattimura",
+          "Sultan Hasanuddin",
+          "Pangeran Antasari"
+        ],
+        "penjelasan": "Tuanku Imam Bonjol adalah tokoh utama Perang Padri di Sumatra Barat."
+      },
+      {
+        "pertanyaan": "Perjanjian Bongaya (1667) dibuat antara VOC dan Kerajaan...",
+        "pilihan": [
+          "Gowa",
+          "Aceh",
+          "Mataram",
+          "Banten"
+        ],
+        "penjelasan": "Perjanjian Bongaya 1667 memaksa Sultan Hasanuddin dari Gowa tunduk kepada VOC."
+      },
+      {
+        "pertanyaan": "Sultan Agung dari Mataram menyerang VOC di Batavia pada tahun 1628 dan...",
+        "pilihan": [
+          "1629",
+          "1700",
+          "1750",
+          "1830"
+        ],
+        "penjelasan": "Sultan Agung dua kali menyerang Batavia, tahun 1628 dan 1629, tetapi gagal."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Tokoh berikut yang BUKAN anggota Tiga Serangkai pendiri Indische Partij adalah...",
+        "pilihan": [
+          "dr. Soetomo",
+          "Douwes Dekker",
+          "Cipto Mangunkusumo",
+          "Ki Hajar Dewantara"
+        ],
+        "penjelasan": "dr. Soetomo adalah pendiri Budi Utomo. Tiga Serangkai Indische Partij: Douwes Dekker, Cipto, Ki Hajar."
+      },
+      {
+        "pertanyaan": "Tokoh terkenal Sarekat Islam yang menjadi guru politik para pemuda adalah...",
+        "pilihan": [
+          "H.O.S. Tjokroaminoto",
+          "Soekarno",
+          "Moh. Hatta",
+          "Sutan Sjahrir"
+        ],
+        "penjelasan": "Tjokroaminoto, pemimpin Sarekat Islam, menjadi guru politik Soekarno dan tokoh muda lainnya."
+      },
+      {
+        "pertanyaan": "Muhammadiyah didirikan pada tahun 1912 oleh...",
+        "pilihan": [
+          "KH Ahmad Dahlan",
+          "KH Hasyim Asy'ari",
+          "Ki Hajar Dewantara",
+          "Samanhudi"
+        ],
+        "penjelasan": "KH Ahmad Dahlan mendirikan Muhammadiyah, sedangkan KH Hasyim Asy'ari mendirikan Nahdlatul Ulama."
+      },
+      {
+        "pertanyaan": "Gagasan berdirinya Budi Utomo bermula dari kampanye...",
+        "pilihan": [
+          "dr. Wahidin Soedirohoesodo",
+          "Moh. Hatta",
+          "Soekarno",
+          "Douwes Dekker"
+        ],
+        "penjelasan": "dr. Wahidin berkampanye mengumpulkan dana beasiswa pelajar, lalu gagasannya disambut pelajar STOVIA."
+      },
+      {
+        "pertanyaan": "Ketua Kongres Pemuda II (1928) adalah...",
+        "pilihan": [
+          "Soegondo Djojopoespito",
+          "Moh. Yamin",
+          "Soekarno",
+          "W.R. Supratman"
+        ],
+        "penjelasan": "Soegondo Djojopoespito memimpin Kongres Pemuda II, sedangkan Moh. Yamin menjadi sekretaris."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Peristiwa Rengasdengklok adalah...",
+        "pilihan": [
+          "Pengamanan Soekarno-Hatta oleh golongan muda",
+          "Sidang BPUPKI",
+          "Pembacaan proklamasi",
+          "Pertempuran melawan Sekutu"
+        ],
+        "penjelasan": "Pemuda membawa Soekarno-Hatta ke Rengasdengklok pada 16 Agustus 1945 agar segera memproklamasikan kemerdekaan."
+      },
+      {
+        "pertanyaan": "Teks proklamasi diketik oleh...",
+        "pilihan": [
+          "Sayuti Melik",
+          "Soekarno",
+          "Moh. Hatta",
+          "Ahmad Soebardjo"
+        ],
+        "penjelasan": "Sayuti Melik mengetik naskah proklamasi dari tulisan tangan Soekarno."
+      },
+      {
+        "pertanyaan": "Pidato tentang dasar negara pada 1 Juni 1945 di sidang BPUPKI disampaikan oleh...",
+        "pilihan": [
+          "Soekarno",
+          "Moh. Yamin",
+          "Soepomo",
+          "Moh. Hatta"
+        ],
+        "penjelasan": "Soekarno menyampaikan gagasan dasar negara yang disebut Pancasila pada 1 Juni 1945."
+      },
+      {
+        "pertanyaan": "UUD 1945 disahkan oleh PPKI pada tanggal...",
+        "pilihan": [
+          "18 Agustus 1945",
+          "17 Agustus 1945",
+          "22 Juni 1945",
+          "1 Juni 1945"
+        ],
+        "penjelasan": "PPKI mengesahkan UUD 1945 sehari setelah proklamasi."
+      },
+      {
+        "pertanyaan": "Pada awal 1946, ibu kota Republik Indonesia dipindahkan ke...",
+        "pilihan": [
+          "Yogyakarta",
+          "Bandung",
+          "Surabaya",
+          "Semarang"
+        ],
+        "penjelasan": "Ibu kota dipindah ke Yogyakarta pada 4 Januari 1946 karena Jakarta tidak aman."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Pemilihan umum pertama di Indonesia dilaksanakan pada tahun...",
+        "pilihan": [
+          "1955",
+          "1945",
+          "1971",
+          "1999"
+        ],
+        "penjelasan": "Pemilu pertama diadakan tahun 1955 untuk memilih anggota DPR dan Konstituante."
+      },
+      {
+        "pertanyaan": "Isi pokok Dekrit Presiden 5 Juli 1959 adalah...",
+        "pilihan": [
+          "Kembali ke UUD 1945",
+          "Berlakunya UUDS 1950",
+          "Pembentukan RIS",
+          "Pembubaran PKI"
+        ],
+        "penjelasan": "Dekrit membubarkan Konstituante dan memberlakukan kembali UUD 1945."
+      },
+      {
+        "pertanyaan": "Peristiwa G30S terjadi pada tahun...",
+        "pilihan": [
+          "1965",
+          "1959",
+          "1966",
+          "1974"
+        ],
+        "penjelasan": "Gerakan 30 September terjadi pada tahun 1965."
+      },
+      {
+        "pertanyaan": "Masa pemerintahan Orde Baru berlangsung pada tahun...",
+        "pilihan": [
+          "1966-1998",
+          "1945-1959",
+          "1959-1966",
+          "1998-sekarang"
+        ],
+        "penjelasan": "Orde Baru berlangsung pada masa pemerintahan Soeharto, tahun 1966 sampai 1998."
+      },
+      {
+        "pertanyaan": "Operasi Trikora (1961) bertujuan merebut kembali...",
+        "pilihan": [
+          "Irian Barat",
+          "Timor Timur",
+          "Kalimantan Utara",
+          "Aceh"
+        ],
+        "penjelasan": "Trikora (Tri Komando Rakyat) bertujuan merebut kembali Irian Barat dari Belanda."
+      }
+    ]
+  ],
+  "susah": [
+    [
+      {
+        "pertanyaan": "Fosil Meganthropus palaeojavanicus pertama kali ditemukan oleh...",
+        "pilihan": [
+          "G.H.R. von Koenigswald",
+          "Eugene Dubois",
+          "Franz Junghuhn",
+          "Thomas Raffles"
+        ],
+        "penjelasan": "Von Koenigswald menemukannya di Sangiran pada tahun 1936."
+      },
+      {
+        "pertanyaan": "Nekara perunggu di Indonesia dipengaruhi oleh kebudayaan...",
+        "pilihan": [
+          "Dongson",
+          "Hoabinh",
+          "Bacson",
+          "Sa Huynh"
+        ],
+        "penjelasan": "Nekara perunggu dipengaruhi kebudayaan Dongson dari Vietnam."
+      },
+      {
+        "pertanyaan": "Menhir pada zaman megalitikum berfungsi sebagai...",
+        "pilihan": [
+          "Tugu pemujaan roh leluhur",
+          "Tempat menyimpan jenazah",
+          "Peti mayat dari batu",
+          "Tempat tinggal"
+        ],
+        "penjelasan": "Menhir adalah tugu batu untuk memuja roh leluhur. Peti mayat dari batu disebut sarkofagus."
+      },
+      {
+        "pertanyaan": "Kebudayaan Sampung (Ponorogo) terkenal dengan alat-alat dari...",
+        "pilihan": [
+          "Tulang",
+          "Perunggu",
+          "Besi",
+          "Kerang"
+        ],
+        "penjelasan": "Budaya Sampung di Ponorogo menghasilkan banyak alat dari tulang dan tanduk."
+      },
+      {
+        "pertanyaan": "Pada zaman logam di Indonesia, manusia tidak melalui zaman...",
+        "pilihan": [
+          "Tembaga",
+          "Perunggu",
+          "Besi",
+          "Batu"
+        ],
+        "penjelasan": "Indonesia langsung mengenal perunggu dan besi, tanpa melalui zaman tembaga."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Prasasti Kedukan Bukit (682 M) berisi tentang...",
+        "pilihan": [
+          "Perjalanan suci Dapunta Hyang",
+          "Perjanjian dagang",
+          "Silsilah raja",
+          "Sumpah kutukan"
+        ],
+        "penjelasan": "Prasasti Kedukan Bukit menceritakan perjalanan suci (siddhayatra) Dapunta Hyang, cikal bakal Sriwijaya."
+      },
+      {
+        "pertanyaan": "Candi Prambanan dibangun pada masa Wangsa Sanjaya oleh...",
+        "pilihan": [
+          "Rakai Pikatan",
+          "Samaratungga",
+          "Airlangga",
+          "Jayabaya"
+        ],
+        "penjelasan": "Rakai Pikatan dari Wangsa Sanjaya memulai pembangunan Prambanan pada abad ke-9."
+      },
+      {
+        "pertanyaan": "Kitab Bharatayuddha digubah pada masa pemerintahan raja...",
+        "pilihan": [
+          "Jayabaya",
+          "Airlangga",
+          "Kertanegara",
+          "Dharmawangsa"
+        ],
+        "penjelasan": "Bharatayuddha digubah Mpu Sedah dan Mpu Panuluh pada masa Raja Jayabaya dari Kediri."
+      },
+      {
+        "pertanyaan": "Raja Kertanegara mengirim Ekspedisi Pamalayu ke...",
+        "pilihan": [
+          "Sumatra",
+          "Bali",
+          "Kalimantan",
+          "Sulawesi"
+        ],
+        "penjelasan": "Ekspedisi Pamalayu (1275) dikirim ke Sumatra untuk memperluas pengaruh Singasari."
+      },
+      {
+        "pertanyaan": "Prasasti Canggal (732 M) menyebut raja pendiri Mataram Kuno bernama...",
+        "pilihan": [
+          "Sanjaya",
+          "Mulawarman",
+          "Purnawarman",
+          "Sri Jayanasa"
+        ],
+        "penjelasan": "Prasasti Canggal menyebut Sanjaya sebagai raja pendiri Mataram Kuno."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Semboyan Bhinneka Tunggal Ika terdapat dalam kitab Sutasoma karya...",
+        "pilihan": [
+          "Mpu Tantular",
+          "Mpu Prapanca",
+          "Mpu Panuluh",
+          "Mpu Kanwa"
+        ],
+        "penjelasan": "Mpu Tantular menulis kitab Sutasoma pada masa Majapahit."
+      },
+      {
+        "pertanyaan": "Perang Paregreg (1404-1406) terjadi antara...",
+        "pilihan": [
+          "Wikramawardhana dan Bhre Wirabhumi",
+          "Gajah Mada dan Raden Patah",
+          "Hayam Wuruk dan Ken Arok",
+          "Raden Wijaya dan Jayakatwang"
+        ],
+        "penjelasan": "Perang Paregreg adalah perang saudara Majapahit yang melemahkan kerajaan."
+      },
+      {
+        "pertanyaan": "Malaka jatuh ke tangan Portugis pada tahun...",
+        "pilihan": [
+          "1511",
+          "1602",
+          "1292",
+          "1596"
+        ],
+        "penjelasan": "Portugis menaklukkan Malaka di bawah pimpinan Alfonso de Albuquerque pada tahun 1511."
+      },
+      {
+        "pertanyaan": "Pendiri Kerajaan Pajang, Jaka Tingkir, bergelar...",
+        "pilihan": [
+          "Sultan Hadiwijaya",
+          "Panembahan Senopati",
+          "Sunan Gunung Jati",
+          "Sultan Agung"
+        ],
+        "penjelasan": "Jaka Tingkir mendirikan Pajang dan bergelar Sultan Hadiwijaya."
+      },
+      {
+        "pertanyaan": "Sunda Kelapa direbut dari Portugis dan diganti namanya menjadi Jayakarta pada 1527 oleh...",
+        "pilihan": [
+          "Fatahillah",
+          "Sultan Trenggono",
+          "Sunan Giri",
+          "Sultan Hasanuddin"
+        ],
+        "penjelasan": "Fatahillah merebut Sunda Kelapa pada tahun 1527 dan menamainya Jayakarta."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "VOC resmi dibubarkan pada tahun...",
+        "pilihan": [
+          "1799",
+          "1816",
+          "1830",
+          "1870"
+        ],
+        "penjelasan": "VOC dibubarkan tahun 1799 karena bangkrut, lalu kekuasaannya diambil alih pemerintah Belanda."
+      },
+      {
+        "pertanyaan": "Perjanjian Giyanti (1755) membagi Kerajaan Mataram menjadi...",
+        "pilihan": [
+          "Surakarta dan Yogyakarta",
+          "Banten dan Cirebon",
+          "Demak dan Pajang",
+          "Gowa dan Tallo"
+        ],
+        "penjelasan": "Perjanjian Giyanti membagi Mataram menjadi Kasunanan Surakarta dan Kesultanan Yogyakarta."
+      },
+      {
+        "pertanyaan": "Trias van Deventer dalam Politik Etis terdiri dari irigasi, edukasi, dan...",
+        "pilihan": [
+          "Emigrasi",
+          "Monopoli",
+          "Industrialisasi",
+          "Eksploitasi"
+        ],
+        "penjelasan": "Trias van Deventer: irigasi, edukasi, dan emigrasi (perpindahan penduduk)."
+      },
+      {
+        "pertanyaan": "Buku History of Java ditulis oleh...",
+        "pilihan": [
+          "Raffles",
+          "Daendels",
+          "Van den Bosch",
+          "Cornelis de Houtman"
+        ],
+        "penjelasan": "Thomas Stamford Raffles menulis The History of Java pada tahun 1817."
+      },
+      {
+        "pertanyaan": "Pangeran Diponegoro ditangkap secara licik pada 1830 di...",
+        "pilihan": [
+          "Magelang",
+          "Surabaya",
+          "Batavia",
+          "Bandung"
+        ],
+        "penjelasan": "Diponegoro ditangkap saat berunding di Magelang pada 1830, lalu diasingkan ke Makassar."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Ikrar Sumpah Pemuda dan lagu Indonesia Raya diperdengarkan pada sesi akhir Kongres Pemuda II di...",
+        "pilihan": [
+          "Gedung Indonesische Clubgebouw",
+          "Gedung Societeit Concordia",
+          "Gedung Proklamasi",
+          "Gedung Volksraad"
+        ],
+        "penjelasan": "Sesi akhir Kongres Pemuda II digelar di Indonesische Clubgebouw, Jalan Kramat Raya 106, Batavia."
+      },
+      {
+        "pertanyaan": "Partai Nasional Indonesia (PNI) didirikan Soekarno pada 1927 di kota...",
+        "pilihan": [
+          "Bandung",
+          "Jakarta",
+          "Yogyakarta",
+          "Surabaya"
+        ],
+        "penjelasan": "Soekarno mendirikan PNI di Bandung pada 4 Juli 1927."
+      },
+      {
+        "pertanyaan": "Perhimpunan Indonesia di Belanda sebelumnya bernama...",
+        "pilihan": [
+          "Indische Vereeniging",
+          "Indische Partij",
+          "Perhimpunan Hindia",
+          "Jong Java"
+        ],
+        "penjelasan": "Indische Vereeniging (1908) berubah nama menjadi Perhimpunan Indonesia."
+      },
+      {
+        "pertanyaan": "Rumusan teks Sumpah Pemuda ditulis oleh...",
+        "pilihan": [
+          "Moh. Yamin",
+          "Soegondo Djojopoespito",
+          "Sayuti Melik",
+          "Sartono"
+        ],
+        "penjelasan": "Moh. Yamin menulis rumusan Sumpah Pemuda dan menyerahkannya kepada Soegondo."
+      },
+      {
+        "pertanyaan": "Partai Komunis Indonesia (PKI) yang berdiri tahun 1920 berasal dari...",
+        "pilihan": [
+          "ISDV",
+          "Indische Partij",
+          "Budi Utomo",
+          "PNI"
+        ],
+        "penjelasan": "ISDV (Indische Sociaal-Democratische Vereeniging) berubah menjadi PKI pada tahun 1920."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Pertempuran 10 November 1945 di Surabaya dipicu oleh tewasnya...",
+        "pilihan": [
+          "Brigjen A.W.S. Mallaby",
+          "Letjen Hein ter Poorten",
+          "Jenderal Spoor",
+          "Laksamana Maeda"
+        ],
+        "penjelasan": "Mallaby tewas pada 30 Oktober 1945. Sekutu lalu mengultimatum rakyat Surabaya dan memicu pertempuran."
+      },
+      {
+        "pertanyaan": "Perundingan Linggarjati (1946) menghasilkan pengakuan Belanda secara de facto atas...",
+        "pilihan": [
+          "Jawa, Sumatra, dan Madura",
+          "Seluruh Hindia Belanda",
+          "Pulau Jawa saja",
+          "Kalimantan dan Sulawesi"
+        ],
+        "penjelasan": "Hasil Linggarjati: Belanda mengakui secara de facto wilayah Jawa, Sumatra, dan Madura."
+      },
+      {
+        "pertanyaan": "Belanda mengakui kedaulatan Republik Indonesia Serikat pada 27 Desember 1949 melalui...",
+        "pilihan": [
+          "Konferensi Meja Bundar",
+          "Perjanjian Renville",
+          "Perjanjian Linggarjati",
+          "Perjanjian Roem-Royen"
+        ],
+        "penjelasan": "Konferensi Meja Bundar di Den Haag menghasilkan pengakuan kedaulatan pada 27 Desember 1949."
+      },
+      {
+        "pertanyaan": "Komandan lapangan Serangan Umum 1 Maret 1949 di Yogyakarta adalah...",
+        "pilihan": [
+          "Letkol Soeharto",
+          "Jenderal Soedirman",
+          "Kolonel A.H. Nasution",
+          "Bung Tomo"
+        ],
+        "penjelasan": "Letkol Soeharto memimpin langsung serangan ke Yogyakarta yang berlangsung sekitar enam jam."
+      },
+      {
+        "pertanyaan": "Perjanjian Renville ditandatangani di atas kapal...",
+        "pilihan": [
+          "USS Renville",
+          "HMS Cumberland",
+          "KM Tjerimai",
+          "Hr.Ms. Java"
+        ],
+        "penjelasan": "Perjanjian Renville (1948) ditandatangani di atas kapal Amerika Serikat, USS Renville."
+      }
+    ],
+    [
+      {
+        "pertanyaan": "Surat Perintah Sebelas Maret (Supersemar) dikeluarkan pada...",
+        "pilihan": [
+          "11 Maret 1966",
+          "30 September 1965",
+          "21 Mei 1998",
+          "5 Juli 1959"
+        ],
+        "penjelasan": "Supersemar dikeluarkan Soekarno pada 11 Maret 1966 dan diserahkan kepada Soeharto."
+      },
+      {
+        "pertanyaan": "UUD 1945 diamandemen sebanyak ... kali pada tahun 1999 sampai 2002.",
+        "pilihan": [
+          "4",
+          "2",
+          "3",
+          "5"
+        ],
+        "penjelasan": "UUD 1945 diamandemen empat kali, yaitu tahun 1999, 2000, 2001, dan 2002."
+      },
+      {
+        "pertanyaan": "Pemilihan presiden secara langsung oleh rakyat pertama kali terjadi pada tahun...",
+        "pilihan": [
+          "2004",
+          "1999",
+          "2001",
+          "2009"
+        ],
+        "penjelasan": "Pemilihan presiden langsung pertama di Indonesia berlangsung pada tahun 2004."
+      },
+      {
+        "pertanyaan": "Referendum Timor Timur tahun 1999 dilaksanakan pada masa Presiden...",
+        "pilihan": [
+          "B.J. Habibie",
+          "Soeharto",
+          "Abdurrahman Wahid",
+          "Megawati"
+        ],
+        "penjelasan": "Referendum digelar 30 Agustus 1999 pada masa Habibie, dan mayoritas memilih berpisah dari Indonesia."
+      },
+      {
+        "pertanyaan": "Peristiwa Malari 1974 terjadi saat kunjungan Perdana Menteri Jepang...",
+        "pilihan": [
+          "Kakuei Tanaka",
+          "Shinzo Abe",
+          "Hideki Tojo",
+          "Eisaku Sato"
+        ],
+        "penjelasan": "Peristiwa Malari (15 Januari 1974) pecah saat kunjungan PM Jepang Kakuei Tanaka."
+      }
+    ]
+  ]
+}
